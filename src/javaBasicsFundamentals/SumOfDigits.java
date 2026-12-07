@@ -9,6 +9,7 @@ public class SumOfDigits {
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter a Number : ");
+
         int number = sc.nextInt();
 
         int sum = 0;
@@ -19,7 +20,7 @@ public class SumOfDigits {
 
             sum = sum + digit;
 
-            number = number/10;
+            number = number / 10;
         }
 
         System.out.println("Sum of Digit : " + sum);
