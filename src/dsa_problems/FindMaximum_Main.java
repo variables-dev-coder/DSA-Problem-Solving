@@ -4,7 +4,7 @@ public class FindMaximum_Main {
 
     public static int findMaximum(int[] arr) {
 
-        int max = 0;
+        int max = arr[0];
 
         for (int i = 1; i < arr.length; i++) {
 
